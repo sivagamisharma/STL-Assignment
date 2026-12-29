@@ -13,8 +13,8 @@ This project focuses on analysis and design of an Online Book Shopping System. I
 ### Group Members and Roles
 | **Name** | **Matric No.** | **Github Username** | **Role** |
 | :--- | :---: | :---: | :---: |
-| SIVAGAMI REKHA SHARMA | S86500 | sivagamisharma | Pseudocode & Flowchart |
-| AMIR ZAQWAN BIN AZLAN | S87488 | mirlowe | Requirement & Introduction |
+| SIVAGAMI REKHA SHARMA | S86500 | sivagamisharma | Pseudocode & Flowcharts |
+| AMIR ZAQWAN BIN AZLAN | S87488 | mirlowe | Requirements & Introduction |
 | QURRATU’AINI BINTI ROSLI | S85601 | Qaini-77 | Formatting & Compiling |
 
 ### Project Structure
