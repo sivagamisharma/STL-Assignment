@@ -1,1 +1,18 @@
-# STL-Assignment
+# Online Book Shopping System
+## Group Project - CSF3023
+
+**Course:** System Thinking and Logic
+
+**Group 5:** Online Book Shopping System
+
+**Session:** 2026/2027 (Sem 1) | **Programme:** Bachelor of Computer Science with Maritime Informatics (Honour) | **Lecture:** Muhammad Syaffiq Hazari bin Zulkifli
+
+### Project Overview
+This project focuses on analysis and design of an Online Book Shopping System. It aims to simplify the book purchasing process and improve convenience for customers and sellers.
+
+### Group Members and Roles
+| **Name** | **Matric No.** | **Github Username** | **Role** |
+| :--- | :---: | :---: | :---: |
+| SIVAGAMI REKHA SHARMA | S86500 | 
+| AMIR ZAQWAN BIN AZLAN | S87488 |
+| QURRATU’AINI BINTI ROSLI | S85601 |
